@@ -1,4 +1,4 @@
-﻿country,indicator,date,year_week,value,source,url
+﻿country,indicator,date,year_week,value,source,url,country_code,new_cases,population,positivity_rate,testing_data_source,testing_rate,tests_done
 Austria,Daily hospital occupancy,2020-04-02,2020-W14,1057,Surveillance,https://www.sozialministerium.at/Informationen-zum-Coronavirus/Neuartiges-Coronavirus-(2019-nCov).html
 Austria,Daily hospital occupancy,2020-04-08,2020-W15,1096,Surveillance,https://www.sozialministerium.at/Informationen-zum-Coronavirus/Neuartiges-Coronavirus-(2019-nCov).html
 Austria,Daily hospital occupancy,2020-04-15,2020-W16,1001,Surveillance,https://info.gesundheitsministerium.at/dashboard_Epidem.html?l=de
@@ -8976,3 +8976,4 @@ United Kingdom,Weekly new hospital admissions per 100k,,2020-W40,5.2320346604065
 United Kingdom,Weekly new hospital admissions per 100k,,2020-W41,7.29964113073647,,https://coronavirus.data.gov.uk
 United Kingdom,Weekly new hospital admissions per 100k,,2020-W42,10.1684826193219,,https://coronavirus.data.gov.uk
 United Kingdom,Weekly new hospital admissions per 100k,,2020-W43,10.2585090258675,,https://coronavirus.data.gov.uk
+
