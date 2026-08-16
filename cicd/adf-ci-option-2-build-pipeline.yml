@@ -3,7 +3,7 @@
 #           Automatically triggered on completion of a pull request and merge to main branch
 #           Validates the Data Factory resources 
 #           Generates the ARM template and publishes for consumption via Release pipeline
-# Build Pipeline Name: ADF CI Option 2 Build Pipeline
+# Build Pipeline Name: ADF CI Option 2 Build Pipeline by abhishek
 
 trigger:
 - main
